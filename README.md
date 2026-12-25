@@ -30,6 +30,12 @@ A free, open-source audio mixer built with SwiftUI, Rust and Core Audio. Bridge 
 ![Core Audio](https://img.shields.io/badge/Core_Audio-555555?style=flat-square&logo=apple&logoColor=white)
 ![Open Source](https://img.shields.io/badge/Open_Source-GPL--3.0--only-16A34A?style=flat-square)
 
+<p align="center">
+  <a href="./assets/bridge-showcase/Bridge-1.webp"><img src="./assets/bridge-showcase/Bridge-1.webp" width="32%" alt="Bridge — native macOS audio mixer with five inputs and five output buses"></a>
+  <a href="./assets/bridge-showcase/Bridge-2.webp"><img src="./assets/bridge-showcase/Bridge-2.webp" width="32%" alt="Bridge Standard layout — three inputs and two buses"></a>
+  <a href="./assets/bridge-showcase/Bridge-3.webp"><img src="./assets/bridge-showcase/Bridge-3.webp" width="32%" alt="Bridge Potato layout — eight inputs and eight buses"></a>
+</p>
+
 **Status:** Apple silicon developer preview, currently unsigned and unnotarized.
 
 [View source and releases →](https://github.com/HamzaMemon-G/Bridge) · [Project website →](https://bridge.hamzamemon.me/)
