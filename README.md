@@ -4,7 +4,7 @@
 
 ### Game & Software Developer · World-builder at heart
 
-I build game systems, intelligent automation, and full-stack experiences.
+I build game systems, native macOS apps, intelligent automation, and full-stack experiences.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hamzamemon.me-7C3AED?style=for-the-badge&logo=safari&logoColor=white)](https://hamzamemon.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamza_Memon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamzamemon-/)
@@ -13,6 +13,26 @@ I build game systems, intelligent automation, and full-stack experiences.
 <sub>Mumbai, India · Also known as <strong>RADAR</strong></sub>
 
 </div>
+
+## Latest release
+
+### [Bridge — Native macOS Audio Mixer](https://github.com/HamzaMemon-G/Bridge)
+
+A free, open-source audio mixer built with SwiftUI, Rust and Core Audio. Bridge began as a small utility for connecting my Windows and Mac audio workflows using VBAN, and evolved into a native mixing and routing application.
+
+- Three mixer layouts, up to 8 inputs and 8 output buses
+- Bidirectional VBAN, six virtual audio devices, DSP and Audio Unit hosting
+- Rust engine with zero third-party Cargo dependencies and independent-clock drift testing
+- MIDI controls, automation and multitrack recording
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Core Audio](https://img.shields.io/badge/Core_Audio-555555?style=flat-square&logo=apple&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open_Source-GPL--3.0--only-16A34A?style=flat-square)
+
+**Status:** Apple silicon developer preview, currently unsigned and unnotarized.
+
+[View source and releases →](https://github.com/HamzaMemon-G/Bridge) · [Project website →](https://bridge.hamzamemon.me/)
 
 ## 🕹️ Current mission
 
@@ -71,6 +91,7 @@ A Django booking portal and Tkinter admin application sharing one parking databa
 Game development   Unity · Unreal Engine · C++ · C# · Lua · Java
 Web & backend      Next.js · React · TypeScript · Django · FastAPI · Node.js
 AI & automation    Python · Machine learning · OCR · Data pipelines · Discord bots
+Native audio        Exploring Swift · SwiftUI · Rust · Core Audio
 Beyond the screen  IoT · ESP32 · Docker · Git · System programming
 ```
 
